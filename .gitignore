@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[oc]
+.venv
+.ipynb_checkpoints/
+
+# Копия стенда ML Engine с данными, моделями и MLflow (создаёт engine_run/run.sh)
+engine_run/stand/
+
+# macOS, временные файлы Word/WPS
+.DS_Store
+.~*
+~$*
+
+# Текст задания (материал курса)
+Практическая работа 3-2.docx
+
+# Отчёт в docx (титул с подписью) и его сборщик (зависит от шаблона вне репозитория)
+*_ПР3_отравление.docx
+build_docx.py
+_pages.json
